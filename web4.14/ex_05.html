@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>合否判定</title>
+    </head>
+    <body>
+        <h1>合否を確認します</h1>
+        <label for="num">点数を入力してください</label>
+        <input type="text" id="num">
+        <button id="calc">運命の結果発表</button>
+        <p id="ans"></p>
+
+        <script>
+            //もしボタンを押したら
+            document.getElementById('calc').addEventListener("click",function(){
+
+                //テキストボックスの数値を取得
+                let input_num = document.getElementById('num').value;
+                let result = '';
+                //合否判定
+
+                //合否を表示
+                document.getElementById('ans').innerHTML = result;
+            })
+        </script>
+    </body>
+</html>
