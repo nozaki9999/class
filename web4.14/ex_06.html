@@ -20,7 +20,10 @@
                 let input_num = document.getElementById('num').value;
                 let result = 0;
                 //1〜入力値までの加算
-
+                for(let i = 1; i <= input_num; i++){
+                    result = result+i;
+                    
+                }
                 //加算した値を表示
                 document.getElementById('ans').innerHTML = result;
             })

@@ -20,6 +20,14 @@
                 let input_num = document.getElementById('num').value;
                 let result = '';
                 //合否判定
+                    if(input_num==100){
+                        result="100点満点素晴らしい！";
+                    }else if(input_num>=80){
+                        result="合格です！"
+                    }else{
+                        result="残念。不合格です。"
+                    }
+                        
 
                 //合否を表示
                 document.getElementById('ans').innerHTML = result;
