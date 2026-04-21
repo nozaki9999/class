@@ -8,19 +8,17 @@
     <body>
         <h1>連想配列を使って計算します</h1>
         <p id="ans"></p>
-
+        
         <script>
             //オブジェクト
-            let item1 = {id:'020324',name:"おーいお茶",price:130};
+            let item1 = {id:'020324',name:"おーいお茶",price:100};
             let item2 = {id:'020325',name:"BOSS Premium無糖コーヒー",price:140};
 
             //ダイアログから購入本数を取得
-            var num = parseInt(window.prompt("購入本数を入れてください"));
-                //item1の値段を取得
-                //let itemPrice =
-                //計算して「おーいお茶をxx本買うと〇〇円です。」となるようにresultに代入
-                //let result =
-                //表示
+            let num = parseInt(window.prompt("購入本数を入れてください"));
+                //item1の値段を取得計算して「おーいお茶をxx本買うと〇〇円です。」となるようにresultに代入
+                let result = item1['price']*num;
+                
                 document.getElementById('ans').innerHTML = result;
                 
         </script>
