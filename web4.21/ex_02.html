@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>拡張for文</title>
+    </head>
+<body>
+    <h1>練習02</h1>
+    <p id="total"></p>
+    <p id="average"></p>
+<script>
+    let arr = [100,82,39,77,91];
+    let total = 0;
+    //拡張for文
+    for (let cnt in arr){
+        total=total+arr[cnt];
+    }
+
+
+    let ave = total / arr.length;
+    document.getElementById('total').innerHTML = "合計値は"+total+"です。";
+    document.getElementById('average').innerHTML = "平均値は"+ave+"です。";
+</script>    
+</body>
+</html>
